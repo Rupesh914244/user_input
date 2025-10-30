@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Teller</title>
+</head>
+<body>
+    <script>
+        let name = prompt("What is your name?");
+        let age = prompt("What is your age?");
+        let mark = Number(prompt("What are your marks? (out of 500)"));
+
+        let grade = "";
+
+        if (mark >= 470) {
+            grade = "A";
+        } 
+        else if (mark >= 400) {
+            grade = "B";
+        } 
+        else if (mark >= 300) {
+            grade = "C";
+        } 
+        else if (mark >= 230) {
+            grade = "D";
+        } 
+        else {
+            grade = "F";
+        }
+
+        if (grade == "F") {
+            alert(`Name: ${name}\nAge: ${age}\nMarks: ${mark}\nGrade: ${grade}\nStatus: You have failed.`);
+        } 
+        else {
+            alert(`Name: ${name}\nAge: ${age}\nMarks: ${mark}\nGrade: ${grade}\nStatus: Congratulations! You passed.`);
+        }
+    </script>
+</body>
+</html>
